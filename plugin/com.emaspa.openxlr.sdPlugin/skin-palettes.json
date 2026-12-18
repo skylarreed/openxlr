@@ -336,7 +336,7 @@
     "Ox.Text.Ghost": "#0c2616"
   },
   "wave": {
-    "Ox.Card.Background": "#1b202a",
+    "Ox.Card.Background": "#1d2026",
     "Ox.Text.Primary": "#eef3fb",
     "Ox.Text.Muted": "#a6b2c4",
     "Ox.Led.On": "#41d793",

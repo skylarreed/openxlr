@@ -48,15 +48,13 @@ every package has them and there is nothing to install:
 - **Nyan Pink**, a dark plum palette with candy pink faders, cyan details
   and segmented green, amber and red meters. It keeps the classic mixer
   arrangement and the saved section order.
-- **Wave**, Broadcast's arrangement in a palette of its own: dark charcoal
-  cards with a thin border, grey faders and green meters, and a wider name
-  column in the matrix. HEADPHONES and MONITOR's toolbar share the row
-  above the matrix, INPUTS is hidden, and APPLICATIONS is under the matrix
-  in columns of up to four. Its cards sit 8 pixels apart where Broadcast's sit 12.
-  Where the UI is wide its matrix cells, application tiles and classic tiles grow
-  and its faders stop at 640 pixels, as in Compact Desk and Nyan Pink.
-  It uses the same routing and controls as the other skins; no Elgato
-  artwork or additional software is needed.
+- **Wave**, Broadcast's matrix arrangement in a polished dark palette: charcoal
+  cards with a thin border, grey faders, green meters and a clear cyan focus
+  accent. HEADPHONES and MONITOR's toolbar share the row above the matrix,
+  INPUTS is hidden, and APPLICATIONS is under the matrix in columns of up to
+  four. It opens at 1440 by 900 for a wide desktop workspace. It uses the same
+  routing and controls as the other skins; no Elgato artwork or additional
+  software is needed.
 - **Hi-Fi**, a 1980s separates stack drawn with images: brushed black
   faceplates, display glass behind the meters, blue VFD meter lines,
   backlit keys and machined fader caps with a red index. Channel names,

@@ -3,8 +3,14 @@
   "schema": 1,
   "id": "wave",
   "name": "Wave",
-  "description": "A dark mixer: grey faders, green meters and each input against every mix.",
+  "description": "A polished dark matrix mixer with clear channel rows, mix columns and compact controls.",
   "author": "OpenXLR",
+  "window": {
+    "size": {
+      "width": 1440,
+      "height": 900
+    }
+  },
   "controls": {
     "button": "flat",
     "fader": "console",
@@ -13,13 +19,13 @@
     "mute": "flat"
   },
   "tokens": {
-    "Ox.Window.Background": "#11141b",
-    "Ox.Card.Background": "#1b202a",
-    "Ox.Card.BorderBrush": "#303846",
+    "Ox.Window.Background": "#15171b",
+    "Ox.Card.Background": "#1d2026",
+    "Ox.Card.BorderBrush": "#303640",
     "Ox.Card.BorderThickness": 1,
     "Ox.Card.CornerRadius": 8,
-    "Ox.Tile.Background": "#242b37",
-    "Ox.Tile.BorderBrush": "#384353",
+    "Ox.Tile.Background": "#272c34",
+    "Ox.Tile.BorderBrush": "#3a424e",
     "Ox.Tile.BorderThickness": 1,
     "Ox.Tile.CornerRadius": 6,
     "Ox.Dialog.Background": "#1b202a",
@@ -96,7 +102,7 @@
     "Ox.Tooltip.Background": "#111720",
     "Ox.Tooltip.Foreground": "#eef3fb",
     "Ox.Tooltip.BorderBrush": "#4c596c",
-    "Ox.Accent": "#45b7ff",
+    "Ox.Accent": "#55c7f5",
     "Ox.Flow.Background": "#11141b",
     "Ox.Flow.Card": "#242b37",
     "Ox.Flow.CardSelected": "#123f5c",
