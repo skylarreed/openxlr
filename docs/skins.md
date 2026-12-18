@@ -48,15 +48,14 @@ every package has them and there is nothing to install:
 - **Nyan Pink**, a dark plum palette with candy pink faders, cyan details
   and segmented green, amber and red meters. It keeps the classic mixer
   arrangement and the saved section order.
-- **Wave**, a Wave Link-style channel layout in a palette of its own: dark
-  charcoal cards with a thin border, grey faders and green meters. INPUTS is
-  visible as a rack of microphone rows, and the submixer shows Monitor and
-  Stream as two horizontal banks of vertical channel strips with a master strip
-  at the end of each bank. APPLICATIONS follows in columns of up to four,
-  while HEADPHONES and MONITOR stay compact below the channel controls. Its
-  cards sit 8 pixels apart, and its wider application tiles and faders grow
-  with the window. It uses the same routing and controls as the other skins;
-  no Elgato artwork or additional software is needed.
+- **Wave**, a Wave Link-style matrix in a palette of its own: dark charcoal
+  cards with a thin border, grey faders and green meters. MIXES are columns,
+  channels are rows, and every cell holds a compact send mute, meter and
+  horizontal fader. HEADPHONES and MONITOR share the toolbar row above the
+  matrix, while APPLICATIONS follows below in columns of up to four. It opens
+  at 1440 by 900 so the matrix has the wide desktop shape of Wave Link. It
+  uses the same routing and controls as the other skins; no Elgato artwork or
+  additional software is needed.
 - **Hi-Fi**, a 1980s separates stack drawn with images: brushed black
   faceplates, display glass behind the meters, blue VFD meter lines,
   backlit keys and machined fader caps with a red index. Channel names,
