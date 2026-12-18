@@ -145,50 +145,24 @@
       "spacing": 8,
       "children": [
         {
-          "kind": "grid",
-          "id": "mixes",
-          "spacing": 8,
-          "columns": [
-            {
-              "star": 1
-            },
-            {
-              "size": 360
-            }
-          ],
-          "rows": [
-            "auto",
-            "auto"
-          ],
-          "children": [
-            {
-              "kind": "region",
-              "region": "headphones",
-              "row": 0,
-              "column": 0
-            },
-            {
-              "kind": "region",
-              "region": "monitor",
-              "row": 0,
-              "column": 1
-            },
-            {
-              "kind": "region",
-              "region": "submixer",
-              "row": 1,
-              "column": 0,
-              "columnSpan": 2
-            }
-          ]
-        },
-        {
           "kind": "region",
           "region": "inputs"
         },
         {
           "kind": "region",
+          "region": "submixer"
+        },
+        {
+          "kind": "region",
           "region": "applications"
+        },
+        {
+          "kind": "region",
+          "region": "headphones"
+        },
+        {
+          "kind": "region",
+          "region": "monitor"
         }
       ]
     },
@@ -208,51 +182,46 @@
         "template": "output-toolbar"
       },
       "submixer": {
-        "template": "mix-matrix",
-        "matrix": {
-          "rowHead": {
-            "parts": [
-              "identity",
-              "binding",
-              "mute",
-              "gain",
-              "meter",
-              "processing",
-              "effects"
-            ],
-            "label": {
-              "style": "icon-and-text"
-            }
+        "template": "mix-banks",
+        "orientation": "horizontal",
+        "visibleBanks": 2,
+        "selectionDefaults": ["monitor", "stream"],
+        "picker": "buttons",
+        "strip": {
+          "template": "vertical-strip",
+          "partsOrder": ["identity", "meter", "fader", "value", "mute"],
+          "fader": {
+            "orientation": "vertical",
+            "direction": "normal"
           },
-          "columnHead": {
-            "parts": [
-              "identity",
-              "outputs",
-              "mute",
-              "master",
-              "effects"
-            ],
-            "label": {
-              "style": "icon-and-text"
-            }
+          "meter": {
+            "orientation": "vertical",
+            "placement": "beside-fader"
           },
-          "cell": {
-            "parts": [
-              "mute",
-              "fader",
-              "value"
-            ],
-            "muted": "dim",
-            "valuePlacement": "over-fader"
-          },
-          "meter": "under-fader"
+          "label": {
+            "style": "icon-and-text"
+          }
         },
-        "popOut": {
-          "default": "docked"
+        "master": {
+          "template": "master-strip",
+          "label": {
+            "style": "icon-and-text"
+          }
         }
       },
       "inputs": {
-        "visibility": "hidden"
+        "template": "input-rack",
+        "strip": {
+          "template": "input-row",
+          "partsOrder": ["identity", "binding", "meter", "gain", "hardware-controls", "effects"],
+          "label": {
+            "style": "icon-and-text"
+          },
+          "meter": {
+            "orientation": "horizontal",
+            "placement": "below-label"
+          }
+        }
       },
       "applications": {
         "template": "application-columns",
